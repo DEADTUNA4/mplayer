@@ -74,9 +74,7 @@ impl eframe::App for MPlayer {
                                 let seconds = track.duration % 60;
                                 ui.label(format!("{minutes}:{seconds:02}"));
                                 if ui.button("Open in Deezer ↗").clicked() {
-                                    if let Err(error) = webbrowser::open(&track.link) {
-                                        self.status = format!("Could not open browser: {error}");
-                                    }
+                                    let _ = webbrowser::open(&track.link);
                                 }
                             },
                         );
