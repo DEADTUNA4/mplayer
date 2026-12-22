@@ -1,0 +1,12 @@
+[package]
+name = "mplayer"
+version = "0.1.0"
+edition = "2021"
+description = "A lightweight desktop music discovery client"
+license = "GPL-3.0-or-later"
+
+[dependencies]
+eframe = "0.31"
+reqwest = { version = "0.12", features = ["blocking", "json", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+webbrowser = "1"
